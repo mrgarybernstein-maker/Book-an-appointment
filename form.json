@@ -2,7 +2,8 @@
   "title": "Book an appointment",
   "subtitle": "Please fill in all fields marked with *",
   "submitLabel": "Submit",
-  "description": "Monthly Volunteer Report // Rapport mensuel du bénévolat",
+  "description": "Book an appointment",
+  "sheetsURL": "https://script.google.com/macros/s/AKfycbw_EeWeEDXGI-iQCpVnVZrewqLoi1wNOW3C1-_WZQM1PCOa18yaPiOAibQVD9swYvL4lQ/exec",
   "fields": [
     {
       "id": "booking-for",
