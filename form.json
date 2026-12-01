@@ -2,6 +2,7 @@
   "title": "Book an appointment",
   "subtitle": "Please fill in all fields marked with *",
   "submitLabel": "Submit",
+  "description": "Monthly Volunteer Report // Rapport mensuel du bénévolat",
   "fields": [
     {
       "id": "booking-for",
